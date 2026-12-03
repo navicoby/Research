@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-02T01:30:02Z",
- "count": 1685,
+ "generated": "2026-12-03T01:30:00Z",
+ "count": 1706,
  "topics": {
-  "world-models": 870,
-  "spatial-ai": 378,
-  "functional-structural-plant": 50,
-  "plant-digital-twin": 69,
-  "clonal-plant-modeling": 124,
-  "plant-3d-reconstruction": 96,
-  "agent-based-ecology": 34,
-  "construction-bim": 52,
+  "clonal-plant-modeling": 126,
+  "functional-structural-plant": 51,
+  "world-models": 876,
+  "plant-digital-twin": 72,
+  "spatial-ai": 384,
+  "construction-bim": 53,
+  "plant-3d-reconstruction": 97,
+  "agent-based-ecology": 35,
   "landscape-bim": 12
  },
  "sources": [
@@ -18,6 +18,451 @@
  ],
  "note": "초록까지만 수록. 원문은 각 논문의 출판사 링크로.",
  "papers": [
+  {
+   "id": "arxiv:2612.01587",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01587v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01587v1",
+   "oa": true,
+   "title": "Complexity as an evolutionary response to parasites",
+   "published": "2026-12-01",
+   "authors": [
+    "Marco Tuccio",
+    "Luis Seoane",
+    "Ricard Solé"
+   ],
+   "cat": "q-bio.PE",
+   "topic": "clonal-plant-modeling",
+   "added": "2026-12-03",
+   "tldr": "기생충이 숙주의 복제 효율을 희생하면서 감염에 대한 저항력을 높이는 방식으로 진화적 압력을 조절하는 메커니즘을 이론적 틀로 개발했다. 분석 결과, 기생충 압력이 임계점을 넘어서면 숙주의 복잡성(complexity)을 촉진시키며, 이 복잡성의 반응은 복제 비용이 아닌 제공하는 보호 효과에 의해 결정됨을 밝혔다."
+  },
+  {
+   "id": "oa:10.1007/s00468-026-02856-6",
+   "source": "OpenAlex",
+   "venue": "Trees",
+   "url": "https://doi.org/10.1007/s00468-026-02856-6",
+   "doi": "10.1007/s00468-026-02856-6",
+   "pdf_url": "https://www.researchsquare.com/article/rs-10451679/latest.pdf",
+   "oa": true,
+   "title": "Plant architecture reveals contrasting developmental strategies in two threatened West African timber species (Khaya senegalensis and Pterocarpus erinaceus): implications for conservation and sustainable forest management",
+   "published": "2026-12-01",
+   "authors": [
+    "Beda Innocent Adji",
+    "Doffou Sélastique Akaffou",
+    "Kouadio Henri Kouassi",
+    "Jérôme Duminil",
+    "Sylvie-Annabel Sabatier",
+    "Sylvie Annabel Sabatier"
+   ],
+   "cat": "article",
+   "topic": "functional-structural-plant",
+   "added": "2026-12-03",
+   "tldr": "이 연구는 멸종 위기에 처한 두 서아프리카 목재종(*Khaya senegalensis*와 *Pterocarpus erinaceus*)의 건축적 발달 과정을 종자 단계부터 노화까지 완전히 분석하여 처음으로 기술했다. 분석 결과, 두 종 모두 유년기 확립, 건축 구성, 생식 전환, 그리고 수관 재구조화의 네 단계로 구성된 발달 궤적을 보였으며, 각각 Rauh 모델과 Troll 모델이라는 뚜렷하게 구분되는 건축적 모델을 따른 것으로 확인되었다."
+  },
+  {
+   "id": "arxiv:2612.02452",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.02452v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.02452v1",
+   "oa": true,
+   "title": "CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models",
+   "published": "2026-12-01",
+   "authors": [
+    "Junyuan Xiao",
+    "Yawen Shao",
+    "Siyu Ren",
+    "Xin Zhou",
+    "Jingqi Tian",
+    "Cheng Chen",
+    "Kepan Nan",
+    "Chen Zhao",
+    "Zhennan Chen",
+    "Zhehan Kan",
+    "Yanlin Liu",
+    "FengJiao Chen"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-03",
+   "tldr": "CohereWorld는 강화 학습 후처리 프레임워크로, 공간적 및 장기적 일관성을 강화하기 위해 두 가지 보상(Cross-Action Branch Consistency Reward와 Long-Horizon Loop Consistency Reward)을 도입합니다. 이 보상들은 노이즈 매칭된 액션 브랜치 간의 장면 일관성과 폐쇄된 카메라 경로에서의 장면 복구 능력을 평가하여, 시각적 일관성을 향상시킵니다. 실험 결과, 이 프레임워크는 CohereBench에서 뛰어난 교차 액션 및 루프 일관성을 입증했습니다."
+  },
+  {
+   "id": "arxiv:2612.02100",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.02100v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.02100v1",
+   "oa": true,
+   "title": "UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing",
+   "published": "2026-12-01",
+   "authors": [
+    "Haohua Que",
+    "Yishan Wang",
+    "Haojia Gao",
+    "Mingkai Liu",
+    "Qian Zhang",
+    "Aolin You",
+    "Rong Zhao",
+    "Qi Wei",
+    "Hua Li",
+    "Fei Qiao"
+   ],
+   "cat": "cs.RO",
+   "topic": "world-models",
+   "added": "2026-12-03",
+   "tldr": "UnloadBench는 로봇의 인식부터 동작까지를 포함하는 완전한 시스템을 폐쇄 루프 환경에서 평가하는 최초의 벤치마크이다. 이 벤치마크는 시뮬레이션 검증된 결과를 기반으로 하며, 다양한 적재물 시나리오를 생성하여 기존의 인간 작업 결과와 비교하고 후보 픽(pick)의 성능을 순위를 매기는 데 사용된다."
+  },
+  {
+   "id": "arxiv:2612.01869",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01869v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01869v1",
+   "oa": true,
+   "title": "Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning",
+   "published": "2026-12-01",
+   "authors": [
+    "Marc Höftmann",
+    "Jan Robine",
+    "Stefan Harmeling"
+   ],
+   "cat": "cs.AI",
+   "topic": "world-models",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 LeWorldModel(LeWM)을 확장하여 단일 목표 이미지가 아닌 성공적인 결과들의 집합을 목표로 계획하도록 학습하는 방법을 제안합니다. 예측 표현과 목표 특이적 비용 평가를 분리하고 목표 투영기(goal projector)를 학습시켜, 투영된 잠재 벡터와 목표 예제들의 평균 간 거리를 계획 비용으로 정의하며, 이를 통해 기존의 잠재 모델 예측 제어 절차에 통합하여 적용했습니다. 실험 결과, 이 비선형 투영기는 기존 방법들보다 향상된 성능을 보이며 과제별 계획 비용을 학습하는 것이 가능함을 입증했습니다."
+  },
+  {
+   "id": "arxiv:2612.01845",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01845v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01845v1",
+   "oa": true,
+   "title": "Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation",
+   "published": "2026-12-01",
+   "authors": [
+    "Shuyang Hao",
+    "Shuaijun Liu",
+    "Chenglong Zhang",
+    "Feiyang You",
+    "Ningxin Su"
+   ],
+   "cat": "cs.RO",
+   "topic": "world-models",
+   "added": "2026-12-03",
+   "tldr": "본 논문은 로봇 조작을 위한 VLA 모델이 갖는 물리적 예측 능력의 한계를 극복하고자, 스킬 조건화된 월드 토큰을 활용하는 예측 증강 프레임워크(APC)를 제안했다. APC는 잠재적 세계 병목(bottleneck)을 통해 거시적 의도와 미시적 제어를 분리하고, 특정 기술(skill)에 맞춰 예측을 집중시켜 작업과 무관한 전역적 맥락을 걸러낸다. 이 방법을 통해 훈련된 모델은 더 견고하고 기하학적으로 정확한 연속 제어 성능을 달성했다."
+  },
+  {
+   "id": "arxiv:2612.01672",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01672v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01672v1",
+   "oa": true,
+   "title": "AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling",
+   "published": "2026-12-01",
+   "authors": [
+    "Jianqiang Xiao",
+    "Zhengyang Han",
+    "Xiang Deng",
+    "Zhekai Zhang",
+    "Changfeng Sun",
+    "Liqiang Nie"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 비행체(UAV)를 위한 조건 없는 4D 의미론적 점유(occupancy) 생성 프레임워크인 AeroOcc를 제안했다. 이 프레임워크는 431개의 비행 시나리오 데이터를 사용하여 4차원 의미론적 점유 그리드를 생성하며, 공간적으로 이질적인 비행 관측을 개선하기 위해 기하학적 적응 합성(GA-ESS)과 4D 기하학적 앵커를 도입하여 재구성 정확도를 향상시켰다."
+  },
+  {
+   "id": "arxiv:2612.01651",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01651v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01651v1",
+   "oa": true,
+   "title": "World Models on Segmentation Features enable Mask-Guided Planning",
+   "published": "2026-12-01",
+   "authors": [
+    "Lorenzo Bianchi",
+    "Luca Barsellotti",
+    "Fabrizio Falchi",
+    "Nicola Messina",
+    "Fabio Carrara"
+   ],
+   "cat": "cs.CV",
+   "topic": "world-models",
+   "added": "2026-12-03",
+   "tldr": "이 연구는 실제 환경에서 비현실적인 RGB 목표 이미지 대신 마스크 기반 시각 계획을 사용하여 견고한 대안을 제시한다. 연구진은 Segment Anything 3(SAM3) 백본의 잠재 표현을 학습하여 행동 조건화된 세계 모델(SAM-WM)을 구축했으며, 이를 통해 지오메트릭 비용 함수(gIoU)를 이용해 경로 탐색을 유도하여 기존 모델 대비 복잡한 공간 작업에서 성능을 향상시켰다."
+  },
+  {
+   "id": "arxiv:2612.01946",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01946v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01946v1",
+   "oa": true,
+   "title": "ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos",
+   "published": "2026-12-01",
+   "authors": [
+    "Ruiming Du",
+    "Yiyuan Lin",
+    "Rundong Luo",
+    "Yuekun Dai",
+    "Kaiwen Sheng",
+    "Tian Qiu",
+    "Daoyuan Jin",
+    "Yu Jiang"
+   ],
+   "cat": "cs.CV",
+   "topic": "plant-digital-twin",
+   "added": "2026-12-03",
+   "tldr": "ARGO는 현장 비디오를 시뮬레이션 환경에 적합한 장면으로 재구성하는 에이전트 기반의 실시간-시뮬레이션 프레임워크이다. 이 방법은 비전-언어 에이전트와 L-TreeSim 모델을 결합하여 관찰된 과수원 구조를 파라메트릭 축형 나무로 재구성하고, 이를 통해 시각적 메시와 오일러-베르누이 보 이론에 기반한 물리적 운동 모델을 생성하며 계절적 성장 변화를 시뮬레이션한다."
+  },
+  {
+   "id": "arxiv:2612.01331",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01331v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01331v1",
+   "oa": true,
+   "title": "Probabilistic Identification of Full-Scale Post-Tensioned Concrete Beams from Laboratory and Outdoor Load Tests",
+   "published": "2026-12-01",
+   "authors": [
+    "Matyáš Ratislav",
+    "Eliška Kočková",
+    "Jan Sýkora"
+   ],
+   "cat": "cs.CE",
+   "topic": "plant-digital-twin",
+   "added": "2026-12-03",
+   "tldr": "이 연구는 고강도 콘크리트 빔의 재료 및 모델 파라미터를 식별하기 위한 확률론적 보정 프레임워크를 제시하며, 실험 데이터를 기반으로 이를 검증했습니다. 비선형 유한요소 모델의 계산 부담을 줄이기 위해 근사 모델을 개발했으며, 민감도 분석 결과 전체 응답 분산의 95% 이상이 단 10개의 핵심 모델 파라미터에 의해 결정됨을 밝혀냈습니다."
+  },
+  {
+   "id": "arxiv:2612.02243",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.02243v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.02243v1",
+   "oa": true,
+   "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+   "published": "2026-12-01",
+   "authors": [
+    "Jinghua Hou",
+    "Zhe Liu",
+    "Yuxiang Lu",
+    "Zhenya Yang",
+    "Hengshuang Zhao"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 시각 인코더가 의미 정보와 공간 정보를 동시에 처리할 때 발생하는 성능 저하 문제를 해결하기 위해, 시각 표현을 패치 토큰과 학습 가능한 컴포저 토큰이라는 두 개의 분리된 토큰 세트로 분리하는 Side-Decoupled Language-Image Pre-Training(SdLIP)을 제안합니다. 이 모델은 분리된 토큰을 통해 기존 모델 대비 깊이 추정 및 의미 분할 성능을 향상시키고 로봇 지능을 크게 개선하는 최적의 공간 지능을 달성했습니다."
+  },
+  {
+   "id": "arxiv:2612.01853",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01853v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01853v1",
+   "oa": true,
+   "title": "Metrically Biased, Visually Consistent: The Error Structure of Depth-Lifted Dynamic Points in Monocular-Inertial SLAM",
+   "published": "2026-12-01",
+   "authors": [
+    "Marco Giberna",
+    "Miguel Fernandez-Cortizas",
+    "Jose Luis Sanchez-Lopez",
+    "Holger Voos"
+   ],
+   "cat": "cs.RO",
+   "topic": "spatial-ai",
+   "added": "2026-12-03",
+   "tldr": "이 연구는 동적 포인트의 깊이 추정 시 학습된 메트릭 단안 깊이 사용으로 인해 발생하는 오류 구조를 분석했습니다. 분석 결과, 포인트 간의 공통 오류와 시간 의존적 오류가 존재하며, 특히 짧은 간격의 차분(differencing) 기법을 통해 상당 부분의 3D 변위 오류를 상쇄할 수 있음을 확인했습니다."
+  },
+  {
+   "id": "arxiv:2612.01741",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01741v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01741v1",
+   "oa": true,
+   "title": "From Demonstrations to Symbolic Planning: Robotic Scene Graph Generation via Symbolic-Consistent Temporal Abstraction",
+   "published": "2026-12-01",
+   "authors": [
+    "Haoyi Zheng",
+    "Daniel Sliwowski",
+    "Dongheui Lee"
+   ],
+   "cat": "cs.RO",
+   "topic": "spatial-ai",
+   "added": "2026-12-03",
+   "tldr": "로봇 시연(demonstrations)을 계획(planning)에 적합한 기호적 표현으로 변환하기 위해, 시연을 시간적으로 일관된 세그먼트로 분할하고 로봇 지식 기반 추론을 통해 기호적 장면 그래프를 생성하는 프레임워크를 제안했다. 이 방법은 기존 방법보다 더 정확하고 계획에 적합한 장면 그래프를 생성하며, 생성된 기호적 연산자를 재사용하여 이전에 보지 못한 실제 작업에 대한 계획을 가능하게 한다."
+  },
+  {
+   "id": "arxiv:2612.01507",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01507v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01507v1",
+   "oa": true,
+   "title": "SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation",
+   "published": "2026-12-01",
+   "authors": [
+    "Xinting Zhang",
+    "Jiayuan Xie",
+    "Yangyang Xu",
+    "Jun Yu"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-03",
+   "tldr": "SPIRE는 의료 추론 분할을 위해 멀티모달 LLM과 확산 기반 마스크 생성 모델을 결합한 통합 프레임워크이다. 이 프레임워크는 세 가지 모듈을 통해 공간적 지도와 의미 조건 간의 일치성을 유지하고, 상호 교환 메커니즘을 도입하여 중간 분할 정보를 언어 모델에 피드백함으로써 마스크 생성의 공간적 일관성을 향상시킨다."
+  },
+  {
+   "id": "arxiv:2612.01506",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01506v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01506v1",
+   "oa": true,
+   "title": "Invariant EKF Based Active SLAM for 3D Exploration with Frontier-Guided Uncertainty-Aware Action Selection",
+   "published": "2026-12-01",
+   "authors": [
+    "Mengya Xu",
+    "Shengduo Chen",
+    "Xianjia Yu",
+    "Liang Zhao",
+    "Tomi Westerlund",
+    "Shoudong Huang",
+    "Qi Hao"
+   ],
+   "cat": "cs.RO",
+   "topic": "spatial-ai",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 탐색 환경에서 환경 커버리지와 추정 정확도를 균형 맞추기 위해 오른쪽 불변 확장 칼만 필터(RIEKF) 기반의 능동적 SLAM 프레임워크를 제안한다. 이 프레임워크는 국소적인 불확도 예측을 통해 후보 액션을 선택하며, 실험 결과 기존 EKF 기반 방법 대비 향상된 추정 정확도와 일관성을 입증했다."
+  },
+  {
+   "id": "arxiv:2612.01495",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2612.01495v1",
+   "pdf_url": "https://arxiv.org/pdf/2612.01495v1",
+   "oa": true,
+   "title": "PhysMap: Online Gaussian Splatting Mapping of Physical Parameters for Interactive Scenes",
+   "published": "2026-12-01",
+   "authors": [
+    "Sibaek Lee",
+    "Seongbo Ha",
+    "Minchul Kang",
+    "Kyeongsu Kang",
+    "Hyeonwoo Yu"
+   ],
+   "cat": "cs.CV",
+   "topic": "spatial-ai",
+   "added": "2026-12-03",
+   "tldr": "PhysMap은 온라인 Gaussian Splatting SLAM 시스템으로, DINOv3 특징을 활용하여 물체의 밀도, 영률, 푸아송 비 등 물리적 파라미터를 추정한다. 이 시스템은 상호작용 측정값을 가우시안 프로세스로 전파하여 유사 객체에 적용하며, 기존 방법 대비 밀도 및 강성 오차를 크게 감소시키고 실제 물체의 질량 오차를 최소화했다."
+  },
+  {
+   "id": "arxiv:2611.40899",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2611.40899v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.40899v1",
+   "oa": true,
+   "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
+   "published": "2026-11-30",
+   "authors": [
+    "Jian Song",
+    "Hongruixuan Chen",
+    "Hao Zheng",
+    "Pengyu Dai",
+    "Yafei Ou",
+    "Yuzeng Chen",
+    "Songxiao Yang",
+    "Junjue Wang",
+    "Junshi Xia",
+    "Ryo Natsuaki",
+    "Naoto Yokoya"
+   ],
+   "cat": "cs.CV",
+   "topic": "plant-digital-twin",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 딥러닝 학습 데이터 생성을 위해 장면 규모의 물리 기반 SAR 시뮬레이터인 SynSAR를 개발했습니다. SynSAR는 GPU 레이 트레이싱 등을 통해 3D 지형 및 구조를 반영한 X-밴드 SAR 이미지를 생성하며, 이로 인해 생성된 데이터셋을 사용하여 훈련된 SAR-광학 매칭 모델이 실제 쌍으로 훈련된 모델보다 최소 3.5점 이상 성능 향상을 보였습니다."
+  },
+  {
+   "id": "arxiv:2611.39522",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2611.39522v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.39522v1",
+   "oa": true,
+   "title": "Semantic Communications for 6G: From Deep Joint Source-Channel Coding to Foundation Models and Agentic AI",
+   "published": "2026-11-29",
+   "authors": [
+    "Yiheng Zhang"
+   ],
+   "cat": "cs.AI",
+   "topic": "construction-bim",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 6G 네트워크 요구사항에 맞춰 비트 전달이 아닌 의미 전달을 목표로 하는 시맨틱 통신(SemCom) 분야의 발전 과정을 체계적으로 고찰한다. 연구의 진화 경로를 추적하고, 기술적 수준부터 효과성까지 세 가지 레벨로 구분된 통신 시스템 모델을 현대 학습 기반 아키텍처에 매핑하며, 특히 지식 기반 추론 및 생성형 모델을 활용한 SemCom의 최신 동향을 분석한다."
+  },
+  {
+   "id": "arxiv:2611.38862",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2611.38862v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.38862v1",
+   "oa": true,
+   "title": "Speed--response trade-off in non-genetic adaptation of a continuous phenotype",
+   "published": "2026-11-28",
+   "authors": [
+    "Henry H. Mattingly"
+   ],
+   "cat": "q-bio.PE",
+   "topic": "clonal-plant-modeling",
+   "added": "2026-12-03",
+   "tldr": "연속적 형질의 비유전적 적응에서, 우리는 후손 생성 과정의 고유 모드(eigenmodes)로 표현형 분포와 선택 압력을 분해하고 각 모드의 이완 시간과 반응 속도 간의 상충 관계를 규명했다. 또한, 주기적으로 환경이 역전되는 조건에서 장기적인 개체군 성장을 극대화하는 최적의 유전 방식에 대한 결과를 도출했다."
+  },
+  {
+   "id": "arxiv:2611.39035",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2611.39035v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.39035v1",
+   "oa": true,
+   "title": "Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting",
+   "published": "2026-11-28",
+   "authors": [
+    "Wenhao Li",
+    "Zixuan Chen",
+    "Jianhuang Lai",
+    "Xiaohua Xie"
+   ],
+   "cat": "cs.CV",
+   "topic": "plant-3d-reconstruction",
+   "added": "2026-12-03",
+   "tldr": "이 논문은 3D 조립 시연 영상을 이용하여 고충실도(high-fidelity)의 3D 부품 조립체를 재구성하기 위한 AssemblyGS 프레임워크를 제안합니다. 이 프레임워크는 3D Gaussian Splatting을 활용하여 부품 수준의 가우시안 표현과 상대적 조립 자세를 계층적 구조(Gaussian Assembly Tree, GAT)로 통합하며, 폐색 인식 추적 및 운동 추정 기법을 통해 조립된 자세와 움직임을 정확하게 복원하여 3D 조립 및 분해를 가능하게 합니다."
+  },
+  {
+   "id": "arxiv:2611.37766",
+   "source": "arXiv",
+   "venue": "arXiv preprint",
+   "url": "http://arxiv.org/abs/2611.37766v1",
+   "pdf_url": "https://arxiv.org/pdf/2611.37766v1",
+   "oa": true,
+   "title": "Invasion speed of cell populations with phase-dependent motility and variable cell-cycle times",
+   "published": "2026-11-27",
+   "authors": [
+    "Stéphanie M. C. Abo",
+    "Ruth E. Baker"
+   ],
+   "cat": "q-bio.PE",
+   "topic": "agent-based-ecology",
+   "added": "2026-12-03",
+   "tldr": "세포의 이동성과 세포 주기 시간 변화를 고려하여 개별 기반 모델을 도입하고 관련 편미분 방정식을 도출했다. 연구 결과, 세포 주기 진행이 결정적일 경우, 세포 주기 단계에 따른 이동성 차이에도 불구하고 침투 속도는 평균 확산 및 순 성장률에만 의존하며, 세포 주기 시간의 변동성은 침투 속도를 2차적으로 증가시킨다."
+  },
   {
    "id": "arxiv:2611.33939",
    "source": "arXiv",
@@ -34,7 +479,8 @@
    ],
    "cat": "cs.LG",
    "topic": "world-models",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "condUQ는 모델 기반 시스템의 오차를 정확하게 정량화하기 위해, 관측 가능한 요인들을 잠재적 품질 지수(QI)로 매핑하여 오차 모델을 조건화하는 방법론을 제안한다. 이 방법은 동일한 QI를 공유하는 오차들이 공통적인 조건부 가우시안 분포를 따르도록 하며, 이를 통해 각 QI별로 오차 모델을 적합하고 보정하여 신뢰성 있는 불확도 정량화를 가능하게 한다."
   },
   {
    "id": "arxiv:2611.33925",
@@ -59,7 +505,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "이 논문은 로봇 월드 모델이 성공적인 시나리오가 아닌 조작 실패 상황을 예측하도록 학습시키는 WorldReforge를 제안했다. 시뮬레이션 데이터를 통해 생성된 이 데이터셋을 활용하여 모델의 객체 궤적 오류를 전반적으로 28.2% 감소시키고, 예측 오류를 43.3% 개선하는 성과를 보였다."
   },
   {
    "id": "arxiv:2611.33872",
@@ -78,7 +525,8 @@
    ],
    "cat": "cs.LG",
    "topic": "world-models",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "정규화 흐름 월드 모델(NFWM)을 도입하여 가역적 관측 인코더와 행동 조건부 확률 예측기를 결합한 모델을 제시했다. 이 모델은 잠재 공간에서 직접 계획하고 미래 시나리오를 검사할 수 있게 하며, 다양한 게임 환경에서 보상 기반 계획을 수행하거나 목표 조건부 제어에서 더 성공적인 행동 시퀀스를 선택하는 등 여러 작업에서 우수한 성능을 입증했다."
   },
   {
    "id": "arxiv:2611.33819",
@@ -100,7 +548,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "MMotion은 텍스트 기반 동작 생성 시, 의미론적 검색, 역학 모델링, 인과적 작업 기억을 통합하는 협업적 다중 스케일 메모리 프레임워크를 제안한다. 이 프레임워크는 생성할 동작의 내용, 변화 과정, 그리고 이전 생성 결과와의 일관성을 결정하기 위해 상호 보완적인 메모리들을 통합하며, 이를 통해 기존 방법론 대비 성능 향상을 입증했다."
   },
   {
    "id": "arxiv:2611.33779",
@@ -126,7 +575,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "DuoWM은 두 가지 보완적인 시각 조건(Action flow와 Object flow)을 통합한 1인칭 드론 비디오 월드 모델이다. Action flow는 미래 카메라 위치를 투영하고, Object flow는 초기 관측을 전방으로 왜곡하여 국소적인 6-DoF 변환을 겹쳐 장면 움직임을 정합시킨다. 이 방법은 기존 최신 방법 대비 실제 도메인 성능 지표(FVD, LPIPS)를 크게 개선했으며, 게임 도메인에서의 AUC 성능을 향상시켰다."
   },
   {
    "id": "arxiv:2611.33764",
@@ -148,7 +598,8 @@
    ],
    "cat": "cs.AI",
    "topic": "world-models",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "이 논문은 기존 강화 학습(RL) 방법의 한계를 극복하기 위해 거주자 중심의 실내 환경 제어 프레임워크를 제안했다. 미래의 열적 관성 및 점유율을 명시적으로 포착하는 실내 환경 월드 모델을 개발하고, 카운터팩추얼 어드밴티지 학습을 통해 지연된 보상 할당 문제를 완화했다. 실험 결과, 이 방법은 기존 최고 성능 방법 대비 에너지 소비를 11.2% 절감하고, 거주자 불편도를 44.2% 감소시키며, 액추에이터 변동을 47.3% 줄이는 등 우수한 다중 목표 성능을 달성했다."
   },
   {
    "id": "arxiv:2611.32025",
@@ -167,7 +618,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "이 논문은 온라인 3D Gaussian Splatting(3DGS) 맵 구축 시 발생하는 과적합 문제를 해결하기 위해 세 가지 방법을 제안한다. 첫째, 구조를 보존하며 새로운 시점을 추가하는 방법, 둘째, 이미지 디테일에 따라 새로운 가우시안을 배치하는 엣지 기반 초기화, 그리고 셋째, 맵 기반 표면 참조에 지속적으로 기여하는 가우시안의 불투명도를 억제하는 자기 참조 투명도 정규화(SOR)를 통해 모델 복잡도를 제어한다."
   },
   {
    "id": "arxiv:2611.32022",
@@ -185,7 +637,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-30"
+   "added": "2026-11-30",
+   "tldr": "이 연구는 경량 VLM(InternVL3-2B)을 사용하여 재난 평가에 필요한 시점 간 비교(temporal grounding)를 체계적으로 진단했습니다. 실제 전/후 이미지 쌍은 반복된 후기 이미지 입력보다 유의미하게 높은 정확도를 보였으며, 이미지 순서 변경은 정확도에 영향을 미쳤으나, 모델은 다른 사건의 이미지 쌍보다 실제 쌍에서 더 높은 성능을 보였습니다."
   },
   {
    "id": "arxiv:2611.31682",
@@ -302,7 +755,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "이 논문은 3D 상호작용 재연(3DIR)을 기반으로 구조적 및 물리적 일관성을 보장하는 편집 가능한 로봇 월드 모델인 RehearsalWorld를 제안한다. 이 모델은 3D 포인트 플로우 모델을 사용하여 예측된 궤적을 정제함으로써 물체 구조와 접촉 관계를 보존하며, 이를 통해 물리적 반응과 시각적 합성 과정을 분리하여 재현된 상호작용 비디오를 합성할 수 있게 한다. 실험 결과, RehearsalWorld는 기존 방법 대비 그리퍼 상대 오프셋을 79%에서 84%까지 감소시키는 성능 향상을 보였다."
   },
   {
    "id": "arxiv:2611.34199",
@@ -323,7 +777,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "Loop4D 프레임워크는 로봇 조작 예측을 위해 움직임과 기하학적 구조를 보존하는 4D 표현을 도입하여 비디오 압축으로 인한 움직임 오류를 줄입니다. 이 프레임워크는 4D VAE를 통해 RGB 및 포인트맵 시퀀스를 압축된 시공간 잠재 벡터로 인코딩하고, Looped Diffusion Transformer를 사용하여 시각적 외관과 기하학적 구조를 통합적으로 예측하여 시뮬레이션된 로봇 조작 과제에서 고품질의 4D 생성을 입증했습니다."
   },
   {
    "id": "arxiv:2611.34130",
@@ -343,7 +798,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "본 연구는 로보틱스에 특화된 물리적 타당성 평가를 위해 WorldPhy라는 새로운 벤치마크를 제안했다. 300개의 과제와 12,000개 이상의 인간 주석을 사용하여 물리적 제약 및 지시 수행 능력을 정밀하게 평가하는 WorldPhyReward를 구축했으며, 이를 통해 기존 모델들이 다양한 로보틱스 시나리오에서 미세한 물리적 타당성을 일관되게 유지하는 데 어려움을 겪는다는 것을 입증했다."
   },
   {
    "id": "arxiv:2611.34115",
@@ -364,7 +820,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "이 논문은 사전 학습 없이도 작동 가능한 SimpleUAV라는 에이전트를 제안했다. 이 에이전트는 고정된 비전-언어 모델(VLM)을 기반으로 현재 시야의 목표 평가와 과거 조건화된 행동 선택을 분리하고, 국소 기하학 및 깊이 기반 검사를 통해 탐색을 수행하며, 이를 통해 기존 방법론 대비 높은 성공률을 달성했다."
   },
   {
    "id": "arxiv:2611.34054",
@@ -381,7 +838,8 @@
    ],
    "cat": "cs.LG",
    "topic": "world-models",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "CARE-WM은 추가적인 지도 학습이나 아키텍처 변경 없이, 예측기 모델이 자체 예측을 기반으로 학습하고 잠재적 정규화 강도를 적응적으로 보정하는 드롭인(drop-in) 훈련 방법을 제안합니다. 이 방법은 기존 방법 대비 계획 성공률을 향상시키고, 잠재적 비용 순위와 실제 과제 비용 간의 일치도를 높여 성능을 개선했습니다."
   },
   {
    "id": "arxiv:2611.33993",
@@ -404,7 +862,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "Aegis-VLA는 예측 기반의 행동 보정을 수행하는 세계 모델 기반의 VLA 프레임워크로, 궤적 세계 모델을 통해 물체 움직임을 예측하고, 이 예측의 개선 정도를 학습하여 보정 적용 여부를 결정하는 신뢰성 게이트를 도입했다. 이 방법은 시뮬레이션된 동적 물체 조작(DOM) 벤치마크에서 기존 모델 대비 11.28%p 높은 56.72%의 성공률을 달성했다."
   },
   {
    "id": "arxiv:2611.32475",
@@ -427,7 +886,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "이 논문은 저고도 및 중고도 UAV의 단안 시각 항법에서 발생하는 회전 및 이동 추정의 오류를 해결하기 위해 회전만을 이용하는 시각 항법(ROVO)을 제안한다. ROVO는 일치된 이미지에서 쌍별 회전을 추정하고 겹치는 창을 통해 이를 강건하게 평균화하여 연속적인 프레임을 정렬함으로써, 기존 SLAM 대비 평균 오리엔테이션 오류를 낮추고 실제 비행 데이터에서 기존 방법들과 유사한 회전 정확도를 달성했다."
   },
   {
    "id": "arxiv:2611.32369",
@@ -446,7 +906,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "스트리밍 비디오 이해를 위해, 시각 상태 그래프(VSG)라는 학습 없는 메모리를 제안했다. VSG는 비디오 스트림을 객체와 관계를 나타내는 그래프 형태로 저장하며, 반복적으로 관찰된 객체는 시간 기록이 담긴 영구 노드로 표현된다. 이 메모리를 통해 질문 시 관련 객체와 이벤트를 검색하여, 제한된 입력 예산 내에서 과거에 대한 추론 능력을 향상시키면서도 실시간 이해도를 유지할 수 있음을 입증했다."
   },
   {
    "id": "arxiv:2611.32335",
@@ -472,7 +933,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "GOLD-SLAM은 LiDAR-깊이 추론을 사용하는 구형(Omnidirectional) Gaussian splatting SLAM 시스템으로, 고품질 렌더링과 정확한 기하학적 재구성을 결합하여 구현했습니다. 이 시스템은 구형 영역에서 추적 및 매핑을 수행하며, 깊이 인식 지도 확장 및 가지치기(DAEP) 기법을 도입하여 누락된 표면을 보완합니다. 실험 결과, 기존의 시점 시스템 대비 경쟁적인 렌더링 품질과 향상된 기하학적 정확도를 보였으며, 평균 PSNR은 5.56~9.10 dB 향상되고 평균 Depth-L1은 71.9~83.9% 감소했습니다."
   },
   {
    "id": "arxiv:2611.32285",
@@ -490,7 +952,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "SofaSpace는 연속적인 평면 강체 이동 및 환경 구성 능력을 평가하기 위한 벤치마크로, 기하학적 적합성, 비국소적 기동 계획, 상호작용 등을 포함하는 3,000개의 시나리오를 제공한다. 연구 결과, 모델들이 제시한 경로의 종점 일치도와 환경 구성의 기능적 적합성에서 큰 격차가 나타났으며, 이는 실행 가능한 검증이 종점 일치도와 기하학적 유효성, 그리고 기능적 준수 여부를 구별하는 기준이 됨을 시사한다."
   },
   {
    "id": "arxiv:2611.32231",
@@ -507,7 +970,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "이 논문은 동적 가우시안 스플랫팅을 초기화하기 위해 동기화된 다중 카메라 비디오에서 구조-움직임(SfM)을 추출하는 ST-SfM을 제안한다. ST-SfM은 시간적 안정성을 고려하여 정적 구조와 공간-시간 관심점(STIPs)을 분리하여 감지하고, 이들을 추적하여 정적 3D 포인트와 동적 4D 포인트(x, y, z, t) 클라우드를 생성한다. 이 희소한 4D 클라우드를 가우시안 스플랫팅 초기화에 사용했을 때, 무작위 초기화 대비 PSNR, SSIM, LPIPS 등 성능 향상을 달성했다."
   },
   {
    "id": "arxiv:2611.32094",
@@ -528,7 +992,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "tldr": "이 논문은 병원 환경에서 필요한 공간 추론 능력을 평가하기 위해 373개 병실 레이아웃을 기반으로 3,368개의 질문을 포함하는 시뮬레이션 벤치마크인 Clinical3D-Bench를 개발했습니다. 이 벤치마크를 통해 기존 멀티모달 LLM의 성능 격차를 확인했으며, 44,750개 질문으로 파인튜닝한 후에는 최상위 모델의 성능을 16~20점 향상시켰습니다. 또한, 3D 맵 대신 비디오에서 장면 기억을 재구성하여 모델이 3D 연산을 수행하도록 유도하는 GeoJeV 기법을 제안했습니다."
   },
   {
    "id": "arxiv:2611.34641",
@@ -549,7 +1014,8 @@
    ],
    "cat": "cs.LG",
    "topic": "world-models",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 모델 기반 강화 학습에서 모델이 관련 없는 방해 요소(distractor)에 과도하게 용량을 사용하는 문제를 해결하기 위해 VIBES(Variational Inference for Bisimulation-based Encoded States)라는 새로운 목표 함수를 제안합니다. 이 목표 함수는 픽셀 재구성 대신 적대적 항을 사용하여 잠재 상태가 보상과 다음 상태를 예측하는 데 충분하도록 강제하며, 이를 통해 관련 정보는 유지하고 무관한 변동성은 제거된 상태를 유도하여 성능을 향상시킵니다."
   },
   {
    "id": "arxiv:2611.34597",
@@ -566,7 +1032,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 학습된 Koopman 선형화 역학을 사용하여 온라인 계산을 줄이는 고속 모델 예측 제어(MPC) 프레임워크인 $\\mu$MPC를 제시한다. 유한 시점 제어 맵을 사전 계산하여 행동 전용 Koopman-Compiled QP를 생성하며, 이를 통해 기존 방법 대비 최대 $108\\times$ 빠른 제약 조건부 MPC 및 $1907\\times$ 빠른 시각-운동 계획 성능을 달성했다."
   },
   {
    "id": "arxiv:2611.34509",
@@ -589,7 +1056,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 잠재 공간 모델(Latent World Models)의 계획 실패 원인 두 가지(방향성 상실 및 조작 오류)를 측정하여 구분했으며, 이를 해결하기 위해 Graph Anchors라는 학습 없는 플래너를 제안했다. Graph Anchors는 모델의 훈련 프레임에 기반한 희소 그래프를 구축하여 목표 지점까지의 최단 경로를 따라 계획 단계를 진행함으로써, 장거리 목표에서 모델의 성공률을 크게 향상시켰다."
   },
   {
    "id": "arxiv:2611.34435",
@@ -613,7 +1081,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 비디오 생성 모델이 시각적 그럴듯함은 보장하지만 실제 물리적 행동의 결과(consequences)를 예측하지 못하는 한계를 극복하기 위해, 강력한 비디오 사전 지식을 보존하고 행동 조건화 능력을 통합하는 최소한의 방법인 Dianjing을 제안합니다. Dianjing은 대규모 비디오 모델의 백본을 고정하고, 로봇 비디오를 사용하여 모델의 극히 일부 파라미터만을 훈련시켜 추가적인 로봇 특화 사전 훈련 없이도 행동 조건화 능력을 효과적으로 활성화할 수 있음을 입증했습니다."
   },
   {
    "id": "arxiv:2611.34422",
@@ -631,7 +1100,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "시각 기반 월드 모델이 상호작용 시 가해지는 힘(force)을 포착하는지 탐구했다. 연구진은 모델 표현이 접촉 발생 여부는 감지하지만, 실제로 가해지는 힘의 크기나 변화를 포착하지 못함을 실험을 통해 확인했으며, 이는 현재 모델의 중요한 능력 부족을 시사한다."
   },
   {
    "id": "arxiv:2611.34302",
@@ -654,7 +1124,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 인간 영상에서 로봇으로의 기술 전이를 위해 Co-World Model(CoWM)을 제안한다. CoWM은 인간과 로봇의 비동기적 데이터를 공동으로 최적화하여 관측을 공유된 객체 관계 상태와 신체별 맥락으로 분리하고, 효과 교환(effect-swap) 등의 목표를 통해 신체 간의 잠재적 동작을 정렬한다. 이를 통해 로봇이 물리적 제약 없이 인간의 동작을 정확하게 수행할 수 있도록 실행 가능한 명령으로 변환하는 데 성공했으며, 시뮬레이션 및 실제 로봇 실험에서 효과성과 플랫폼 간 일반화 능력을 입증했다."
   },
   {
    "id": "arxiv:2611.33878",
@@ -676,7 +1147,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 HD 맵과 액터 주석을 도로 중심의 장면 그래프로 자동 변환하는 Road-KSU 프레임워크를 도입하여, 운전 정책이 내재화한 도로 지식을 분석하는 틀을 제공합니다. 이 프레임워크를 통해 평가한 결과, 학습 데이터와 지리적으로 분리된 테스트에서 액션 기반 성능은 익숙하지 않은 회전에서 기하학적 준수도에 의해 성능 저하가 두드러졌으며, 언어 기반의 질의응답 정확도는 도로 형태와 관계없이 안정적으로 유지되는 이중 분리 현상이 관찰되었습니다."
   },
   {
    "id": "arxiv:2611.33835",
@@ -697,7 +1169,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 도시 3D 장면 이해를 위해 장면 그래프를 활용한 대조적 학습 프레임워크인 3D CoCa v3를 제안했다. 이 프레임워크는 다중 스케일 기하학적 표현 학습을 위한 피라미드 비전 인코더와 구조화된 공간 관계를 강화하는 관계형 설명(MSG)을 통합하여 3D-언어 정렬 성능을 향상시켰으며, 실험 결과 기존 모델 대비 높은 정확도를 달성했다."
   },
   {
    "id": "arxiv:2611.33824",
@@ -715,7 +1188,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 비전문가를 위한 3D 디지털화에 활용할 고품질 데이터셋인 ToysRUs를 제시하고, 모노큘러 비디오를 이용한 인핸드 객체 스캐닝(IHOS)을 위해 구조-동시성(SfM) 기반의 카메라 자세 추정 방법을 연구했습니다. 또한, 손 부분의 투명도 손실을 배제하는 폐색 인식 2D 가우시안 스플랫팅 기법을 도입하여 고충실도 표면 재구성 성능을 기존 방법들보다 크게 향상시켰습니다."
   },
   {
    "id": "arxiv:2611.33591",
@@ -734,7 +1208,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "VivaWorld는 이미지로부터 기하학적 일관성과 시점 일관성을 유지하는 장기 비디오를 생성하기 위한 프레임워크를 제안합니다. 이 프레임워크는 관측된 장면의 기하학을 보존하는 재구성 포인트 클라우드와 360도 새로운 시점을 제공하는 생성된 텍스처 메쉬를 결합한 하이브리드 3D 표현을 구축하며, 카메라 움직임과 객체 관계를 포착하는 하이브리드 카메라 임베딩을 비디오 생성 모델에 통합하여 제어함으로써 최첨단 시각 품질과 카메라 제어 능력을 달성했습니다."
   },
   {
    "id": "arxiv:2611.33411",
@@ -754,7 +1229,8 @@
    ],
    "cat": "cs.AI",
    "topic": "spatial-ai",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "이 논문은 IoT 센서 데이터를 상위 수준의 이벤트 및 활동 레이블로 변환하기 위해 협업 언어 모델을 제로샷 의미 추상화 계층으로 제안한다. 다섯 단계의 워크플로우를 통해 추출된 이벤트 기록은 다운스트림 프로세스 마이닝(PM) 작업에 사용될 수 있으며, 실험 결과, 보조 모델의 협업 역할 분담이 성능 향상에 유리하여 더 작은 최종 분류기에서도 높은 성능을 유지할 수 있음을 입증했다."
   },
   {
    "id": "arxiv:2611.32523",
@@ -779,7 +1255,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-28"
+   "added": "2026-11-28",
+   "tldr": "AirLeg은 시각, 관성 측정, 다리 고유 감각(proprioception)을 융합하는 자체 지도 학습(self-supervised) VIL SLAM 시스템이다. 이 시스템은 시뮬레이션에서 학습된 다리 항법 네트워크를 실제 환경에 적응시키고, 센서 융합을 통해 시각 지도와 네트워크를 상호 보완적으로 지도 학습하여 로봇의 위치 추정 정확도를 향상시켰다. 그 결과, 19개 방법 중 최저 평균 오차를 달성했으며, 적은 데이터로도 낮은 드리프트(0.6%)를 실시간으로 구현했다."
   },
   {
    "id": "oa:10.1093/insilicoplants/diaf024",
@@ -870,7 +1347,8 @@
    ],
    "cat": "q-bio.PE",
    "topic": "clonal-plant-modeling",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "양서류에서 성별에 따른 극단적인 감수 분열 재조합 패턴(heterochiasmy)을 분석하여 수컷 교차점 위치의 계통 발생적 구조를 규명했다. 연구 결과, 염색체 형태(telocentric 또는 metacentric)가 수컷 교차점 위치와 연관되었으며, 성별 특이적 감수 조절과 중심체 위치가 교차점 발생에 순차적으로 영향을 미치는 모델을 제시했다."
   },
   {
    "id": "arxiv:2611.34830",
@@ -888,7 +1366,8 @@
    ],
    "cat": "cs.LG",
    "topic": "world-models",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 연구는 학습 목표와 아키텍처가 월드 모델의 인식적 불확실성(EU)에 미치는 영향을 실증적으로 분석했다. JEPA 기반 모델(LeWM)과 순환 상태 공간 모델(RSSM, DreamerV3)을 비교한 결과, RSSM은 상태 교란을 두 가지 메커니즘을 통해 완화하여 예측기(estimator)에 도달하는 불확실성을 줄이는 것으로 나타났다."
   },
   {
    "id": "arxiv:2611.34739",
@@ -906,7 +1385,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 연구는 내비게이션 월드 모델(NWM)의 훈련 및 실행 코드 간의 미세한 불일치(mismatch)를 감사하여 발견했으며, 입력 오류를 수정함으로써 시각 예측 오류를 42% 감소시키는 효과를 입증했습니다. 또한, 상호작용하는 불일치들을 함께 수정해야 정확도가 향상됨을 확인했으며, 이를 위해 입력 인코딩 일치 여부를 확인하고 수리하는 도구(ActRosetta)를 개발했습니다."
   },
   {
    "id": "arxiv:2611.34730",
@@ -933,7 +1413,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "WorldInteract는 재질 간 상호작용을 재질 의존적 동작 생성과 접촉 응답 계산으로 분해하는 스트리밍 비디오 생성 프레임워크이다. 이 모델은 공통된 속도 증가 인터페이스를 통해 재질에 관계없이 상호작용을 가능하게 하며, 물리 컨트롤러가 접촉을 예측하고 생성기가 학습된 재질 행동을 실행하여 다양한 재질 간의 상호작용을 감독된 데이터 없이 구현했다. 이 방법은 기존 방법론을 능가하며 실제 이미지에서 더 신뢰할 수 있는 밀기 제어 성능을 제공했다."
   },
   {
    "id": "arxiv:2611.34693",
@@ -951,7 +1432,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "ShowNow는 반응성 있는 월드 모델을 위해 미세한(fine-grained) 추측 스트리밍 프레임워크를 도입하여, 사용자 입력이 도착하기 전에 재생 시간 동안 행동 조건화된 미래를 미리 준비합니다. 이 기술을 통해 시스템의 평균 입력-표시 지연 시간을 620ms에서 208ms로 단축했으며, 재시작 빈도를 크게 줄이고 행동 변화에 대한 응답성을 향상시키는 성과를 보였습니다."
   },
   {
    "id": "arxiv:2611.34656",
@@ -978,7 +1460,8 @@
    ],
    "cat": "cs.LG",
    "topic": "world-models",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 논문은 자율 LLM 기반 코딩 에이전트가 읽을 수 있는 월드 모델을 통해 직접 제어 정책을 합성하는 새로운 패러다임을 탐구한다. 이 에이전트들은 환경 지식을 실행 가능한 의사 결정 규칙으로 변환하고 피드백을 통해 정책을 반복적으로 개선하며, 기존 강화 학습(RL) 방법과 동등하거나 더 나은 성능을 보이면서도 훨씬 적은 경험으로 정책을 도출해냄을 입증했다."
   },
   {
    "id": "arxiv:2611.34644",
@@ -1003,7 +1486,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "본 논문은 객체 중심의 역학을 위해 시맨틱 및 기하학적 정보를 결합하여 미래 시각 표현과 3D 객체 흐름을 동시에 생성하는 MotionRep이라는 시각 표현 월드 모델을 제안한다. 고차원 DINO 특징을 생성 모델링에 적합하게 압축하는 DINO-VAE를 도입하고, 조건부 확산 변환기(diffusion transformer)를 통해 관측 및 언어 지시를 기반으로 미래 시각 표현과 흐름을 예측하며, 이 모델은 기존 방식보다 높은 정확도와 일반화 성능을 입증했다."
   },
   {
    "id": "arxiv:2611.34932",
@@ -1023,7 +1507,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "MERLoc은 단일 3D Gaussian Splatting 스캔을 밀집된 기능적 참조 메모리로 변환하여 로봇의 동적 환경 내 위치 추정(localization)을 수행한다. 시각적 유사성 대신 공간적 근접성과 시점 기반 검색 전략을 사용하여 참조 이미지를 선택함으로써, 시나리오 변화에 강건하게 성능을 향상시키고 실제 데이터에서 위치 오차(RMSE)를 15~60% 감소시키는 결과를 보였다."
   },
   {
    "id": "arxiv:2611.34877",
@@ -1041,7 +1526,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 논문은 시각 기반 장소 인식(VPR) 모델 대비 언어 기반 장소 인식(CMPR)의 성능 격차를 해소하기 위해 2단계 프레임워크인 CrossPlace를 제안했다. CrossPlace는 시각 백본과 텍스트 인코더를 결합한 1단계 글로벌 검색과 토큰 수준의 교차 어텐션 재순위 지정(reranking)을 통한 2단계 정제 과정을 통해 성능을 향상시켰으며, 시각 토큰 밀도가 검색 정확도 향상에 가장 큰 기여를 하는 것으로 분석되었다."
   },
   {
    "id": "arxiv:2611.34745",
@@ -1061,7 +1547,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "본 연구는 시각-언어 장면 그래프를 활용한 Embodied QA 시스템의 메모리 성능을 평가하기 위해 '답변 가능성(answerability)' 지표를 정의했다. 그래프를 이용한 기본 모델은 낮은 성능을 보였으나, 네 가지 수정 작업을 통해 답변 가능성을 크게 향상시켰고, 이는 최종 QA 정확도 개선에 긍정적인 영향을 미쳤다."
   },
   {
    "id": "arxiv:2611.34549",
@@ -1079,7 +1566,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 논문은 이기종 장치 간의 협업적 SLAM 문제를 해결하기 위해 CADENCE라는 협업적 가우시안 SLAM 시스템을 제안한다. CADENCE는 피어 간의 일치 여부 판단과 지도 업데이트를 분리하여, 시각적 특징 및 물리적 검증을 통해 후보 매치를 찾고 신뢰도에 따라 관측치가 지도에 기여하도록 제어함으로써, 색상 정보가 불안정하더라도 유용한 깊이 정보를 보존할 수 있음을 입증했다."
   },
   {
    "id": "arxiv:2611.34046",
@@ -1097,7 +1585,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 논문은 시각적 목표를 향해 로봇을 직접 제어하는(thrust 및 각속도 명령) 에지-투-엔드 내비게이션 정책을 제시한다. 이 정책은 SLAM 등 별도의 상태 추정 없이 미지의 3D 환경에서 민첩한 쿼드콥터 비행을 수행할 수 있으며, 1000회의 테스트에서 82.3%의 성공률과 0.10m의 평균 최종 위치 오차를 달성했다."
   },
   {
    "id": "arxiv:2611.33991",
@@ -1120,7 +1609,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "tldr": "이 논문은 시각적 증거로부터 물체의 움직임 크기, 속도, 시간적 변화 등 정량적인 운동학적 이해를 평가하기 위해 정량적 운동학 벤치마크(QK-Bench)를 개발했습니다. 이 벤치마크를 통해 다양한 멀티모달 대규모 언어 모델(MLLM)의 성능을 평가한 결과, 가장 성능이 좋은 모델조차 전체 정확도 41.2%에 불과했으며, 공간적 MLLM에서는 유의미한 상관관계가 나타나지 않았습니다."
   },
   {
    "id": "oa:10.1093/jpe/rtag246",
@@ -1145,7 +1635,8 @@
    ],
    "cat": "article",
    "topic": "clonal-plant-modeling",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 연구는 클론 통합(연결된 vs. 분리된)과 강수량 변화(–50%, 환경 조건, +50%)를 조절하는 현장 실험을 통해 클론 식물 *Leymus secalinus*의 개체군 역학을 분석했습니다. 분석 결과, 개체군 성장률은 강수 강도에 비례하여 증가했으며, 클론 통합된 처리군이 분리된 처리군보다 모든 강수 조건에서 더 높은 성장률을 보였습니다."
   },
   {
    "id": "arxiv:2611.31877",
@@ -1167,7 +1658,8 @@
    ],
    "cat": "cs.CV",
    "topic": "plant-3d-reconstruction",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 골격 기반의 제로샷 액션 인식에서 하위 개념(leaf) 정렬이 상위 개념으로 전이되지 않는 문제를 해결하기 위해 하이퍼볼릭 계층적 의미적 프로토타입($H^2SP$) 프레임워크를 제안했다. 이 프레임워크는 하이퍼볼릭 공간 모델을 사용하여 계층 구조를 표현하고, 재귀적 보간 및 정렬 메커니즘을 통해 골격 움직임이 상위 개념까지 전파되도록 하여 평가된 방법 중 가장 우수한 성능을 달성했다."
   },
   {
    "id": "arxiv:2611.33141",
@@ -1187,7 +1679,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 실시간 제어에 필요한 미래 장면 생성의 비효율성을 해결하기 위해 iWAM이라는 방법을 제안한다. 미래 장면 전체를 디노이즈하는 대신, 단일 비디오 모델 평가에서 추출한 중간 특징을 사용하여 액션 정책을 조건화하도록 설계했으며, 역동성 모델을 활용하여 미래 생성 계산을 절감하는 양방향 흐름 맵을 학습했다. 이를 통해 단 한 번의 모델 평가만으로도 효과적인 조건화 특징을 제공하여, 시뮬레이션 및 실제 로봇 환경에서 WAM의 일반화 이점을 회복했다."
   },
   {
    "id": "arxiv:2611.33035",
@@ -1205,7 +1698,8 @@
    ],
    "cat": "cs.AI",
    "topic": "world-models",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 AI 기반 RAN 제어의 기능적 역할을 비교하기 위해 기술에 독립적인 분류 체계(taxonomy)를 제시합니다. 이 분류 체계는 표현 및 추론, 예측 및 시뮬레이션, 적응 제어, 의사 결정 종합의 네 가지 상호 보완적인 역량으로 구성되며, 이를 통해 다양한 하이브리드 AI RAN 제어 솔루션들이 어떤 역량을 구현하고 결합하는지 분석했습니다."
   },
   {
    "id": "arxiv:2611.32944",
@@ -1229,7 +1723,8 @@
    ],
    "cat": "cs.RO",
    "topic": "world-models",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "DynaMimic은 기존 방법의 물리적 오류를 보완하기 위해 공유된 물리 법칙을 명시적으로 통합한 미분 가능한 월드 모델을 도입했다. 이 모델은 접촉 와(wrench)와 잔여 일반 힘을 예측하여 폐쇄형 라그랑주 동역학을 통해 다음 상태를 계산하며, 이를 통해 기존 SuperMimic 대비 평균 관절 위치 오차(MPJPE)를 18.6% 감소시키는 성능 향상을 보였다."
   },
   {
    "id": "arxiv:2611.32900",
@@ -1248,7 +1743,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 불확실한 목표물 움직임과 로봇의 시점 변화가 결합된 상황에서 발생하는 시각적 관측의 예측 어려움을 해결하기 위해 'Motion-Conditioned World Modeling'을 제안합니다. 이 모델은 예측된 목표 움직임 분포와 로봇의 자율 이동 정보를 잠재 상태 전환에 통합하여 경로 선택 및 이동 진행의 불확실성을 포착하며, 이를 통해 시각적 상태 예측의 기반을 제공합니다. 실험 결과, 이 모델은 개선된 추적 성능과 환경 간 일반화 능력을 입증했습니다."
   },
   {
    "id": "arxiv:2611.32825",
@@ -1270,7 +1766,8 @@
    ],
    "cat": "cs.CV",
    "topic": "world-models",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "EEG-World라는 순환 세계 모델을 도입하여, 이전 뇌 활동과 청각/시각 자극을 기반으로 향후 뇌파 동역학을 예측하는 모델을 개발했습니다. 이 모델은 선형 모델 대비 더 높은 예측 상관관계와 시간적 우위를 보였으며, 학습된 뇌 역학이 새로운 참가자에게도 성공적으로 전이되어 개인별 예측 성능을 향상시켰습니다."
   },
   {
    "id": "arxiv:2611.32811",
@@ -1288,7 +1785,8 @@
    ],
    "cat": "cs.AI",
    "topic": "world-models",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 기존 컴퓨터를 조작하는 에이전트를 훈련시키는 대신, 생성 모델 자체가 컴퓨터 역할을 하도록 훈련시키는 방법을 제안한다. 신경망 튜링 머신 구조를 기반으로 하며, 메모리 저장, 추론 통합, 프레임 예측을 담당하는 세 가지 모듈을 통해 화면 밖의 내용 회상 및 장기적인 작업 수행 능력을 구현하여 파일 복구율을 64.2%까지 높였다."
   },
   {
    "id": "arxiv:2611.33145",
@@ -1311,7 +1809,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 실제 야외 3D 환경을 평가하기 위한 새로운 벤치마크인 Lost on Campus를 제시하며, Vision-Language 모델의 공간 추론 능력(ESR)을 평가하는 통합 프레임워크를 구축했습니다. 실험 결과, 실제 야외 환경은 실내 환경보다 훨씬 높은 공간 추론 요구도를 보이며, 모델들이 시야 예측(spatial foresight) 및 자기 중심적 위치 파악(ego-allocentric localization)에서 주요한 성능 저하를 보임을 확인했습니다."
   },
   {
    "id": "arxiv:2611.33143",
@@ -1336,7 +1835,8 @@
    ],
    "cat": "cs.RO",
    "topic": "spatial-ai",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "ROAM-Bench를 도입하여 로봇 동작 및 충돌 제약 조건 하에서 신체화된 공간 지능 능력을 평가하는 새로운 벤치마크를 제시했다. 이 벤치마크는 250개의 수동 검증 과제를 포함하며, 모델 평가 시 올바른 결과와 요구 사항 충족 여부를 구분하는 독립적인 검사를 수행했다. 분석 결과, 모델들은 요구 사항을 충족하지 못한 올바른 결과와 강한 검사를 통과했음에도 불구하고 잘못된 결과라는 두 가지 상호 보완적인 실패 양상을 보였으며, 목표 관찰의 완전성과 보정된 피드백이 최종 공간 판단에 긍정적인 영향을 미치는 것으로 확인되었다."
   },
   {
    "id": "arxiv:2611.32998",
@@ -1354,7 +1854,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "이 논문은 기하학과 외관을 동시에 최적화할 때 발생하는 모호성을 해결하기 위해, 볼류메트릭 렌더링이나 매개변수적 외관 모델 없이 오직 다중 시점 패치 광 일관성(photoconsistency)만을 사용하여 정확한 신경 암시적 표면 재구성 방법을 제시한다. 이 방법은 첫 번째 표면 교차점을 계산하여 주변 시점 간의 색상 일관성을 평가하며, 비교 대상 방법들 중 가장 낮은 평균 Chamfer 거리를 달성하고 주요 재구성 방법의 기하학적 정확도에 필적하는 성능을 보였다."
   },
   {
    "id": "arxiv:2611.32816",
@@ -1375,7 +1876,8 @@
    ],
    "cat": "cs.CV",
    "topic": "spatial-ai",
-   "added": "2026-11-26"
+   "added": "2026-11-26",
+   "tldr": "기존의 3D 인식 모델 성능 측정의 비일관성을 해결하기 위해, 다양한 지표와 규칙을 적용하여 기하학적 모델을 평가하는 견고하고 결정론적인 정렬 기준을 제공하는 오픈 아레나인 SpatialArena를 개발했다. 이 아레나를 통해 52개 모델을 평가한 결과, 단일 이미지 깊이 추정은 공공 벤치마크에서는 포화 상태에 가깝지만, 프레임 및 시점 간의 일관성 있는 추정에서 3D/4D 모델이 단일 시점 모델을 능가하는 진보를 보임을 확인했다."
   },
   {
    "id": "arxiv:2611.32813",
